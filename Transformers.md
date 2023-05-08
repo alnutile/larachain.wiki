@@ -6,7 +6,7 @@ In the existing example see
 
 `app/Transformers/Types/PdfTransformer.php` which will break the PDF in to DocumentChunks based on pages
 
-### Embed Tranformer 
+### Embed Transformer 
 
 `app/Transformers/Types/EmbedTransformer.php`
 
