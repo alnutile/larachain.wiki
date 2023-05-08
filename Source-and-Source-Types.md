@@ -38,9 +38,9 @@ There is a `meta_data` field that it is encrypted. Depending on the type will be
 
 
 
-## Types
+### Types
 
-### WebFile
+#### WebFile
 
 This is ready to use, point it to a url with a web file and it will download it.
 
@@ -59,10 +59,10 @@ You can see in `database/factories/SourceFactory.php:40`
 ```
 
 
-### Web [COMING SOON]
+#### Web [COMING SOON]
 Simple example of getting a web page for later trasformation
 
-### S3Dir [COMING SOON]
+#### S3Dir [COMING SOON]
 Simple example of getting a web page for later trasformation
 
 ## TODO
