@@ -1,5 +1,6 @@
 These are classes that can step through in order a bunch of transformations to the Document model.
 
+## Classes
 In the existing example see 
 
 ### PdfTransformer 
@@ -12,4 +13,20 @@ In the existing example see
 
 This will turn the chunks into embeddings
   
+
+## Model
+
+The model will reference the classes, like Source, through the `app/Transformers/TransformerTypeEnum.php` Enum
+
+### Type Field 
+
+This will get the relate class from `app/Tranformers/Types` that the app/Transformers/TransformerTypeEnum.php points to
+
+### Order
+This will reference the order it happens in it's relationship to the Project model.
+
+For example Project 1 might have 2 Transformers
+  * PdfTransformer to get all the content out of the PDF into DocumentChunks
+  * EmbedTransformer to the embed all the chunk data
+
 
