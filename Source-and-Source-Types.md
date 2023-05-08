@@ -28,6 +28,8 @@ Then it will get the file and download it.
 You can put your own types in here as long as the extend the `BaseSourceType`
 
 
+
+## Source Types
 You can see the types in `app/Source/SourceTypeEnum.php`
 
 Any thing in the `app/Source/Types` folder can then be used as a type.
@@ -56,7 +58,6 @@ You can see in `database/factories/SourceFactory.php:40`
 ];
 ```
 
-## Source Types
 
 ### Web [COMING SOON]
 Simple example of getting a web page for later trasformation
