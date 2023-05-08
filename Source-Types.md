@@ -26,6 +26,11 @@ You can see in `database/factories/SourceFactory.php:40`
 ];
 ```
 
+### Web [COMING SOON]
+Simple example of getting a web page for later trasformation
+
+### S3Dir [COMING SOON]
+Simple example of getting a web page for later trasformation
 
 ## TODO
 
