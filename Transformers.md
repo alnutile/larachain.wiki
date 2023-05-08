@@ -2,7 +2,14 @@ These are classes that can step through in order a bunch of transformations to t
 
 In the existing example see 
 
-  * app/Transformers/Types/PdfTransformer.php which will break the PDF in to DocumentChunks based on pages
-  * [Coming soon] run embeddings on the document chunks
+### PdfTransformer 
+
+`app/Transformers/Types/PdfTransformer.php` which will break the PDF in to DocumentChunks based on pages
+
+### Embed Tranformer 
+
+`app/Transformers/Types/EmbedTransformer.php`
+
+This will turn the chunks into embeddings
   
 
