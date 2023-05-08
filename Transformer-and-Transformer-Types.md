@@ -1,5 +1,6 @@
 These are classes that can step through in order a bunch of transformations to the Document model.
 
+The runner, like Source is in the Model `run` this knows how to run the request.
 
 
 ## Transformer Model
