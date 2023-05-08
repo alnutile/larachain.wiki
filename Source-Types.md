@@ -18,10 +18,10 @@ You can see in `database/factories/SourceFactory.php:40`
 [
     'type' => SourceTypeEnum::WebFile,
     'meta_data' => [
-    'url' => 'https://wikipedia.com/foo.pdf',
-    'username' => 'foo',
-    'password' => 'bar',
-    'auth' => 'basic',
+      'url' => 'https://wikipedia.com/foo.pdf',
+      'username' => 'foo',
+      'password' => 'bar',
+      'auth' => 'basic',
   ],
 ];
 ```
