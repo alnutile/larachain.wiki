@@ -1,4 +1,4 @@
-## Source
+## Source Model
 These get attached to the Model
 
 And example is the `app/Source/Types/WebFile.php` file.
