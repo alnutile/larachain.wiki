@@ -2,7 +2,7 @@ These are classes that can step through in order a bunch of transformations to t
 
 
 
-## Model
+## Transformer Model
 
 The model will reference the classes, like Source, through the `app/Transformers/TransformerTypeEnum.php` Enum
 
