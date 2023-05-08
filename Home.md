@@ -7,3 +7,6 @@ can be seen here
 
 I'm excited to announce the launch of a new open-source repository for Laravel installation that aims to leverage LangChain patterns and facilitate seamless integration with cutting-edge LLM models such as OpenAI and others.
 
+## Getting Started
+You can fork this and just install it like any Laravel App.
+
