@@ -41,3 +41,7 @@ This will turn the chunks into embeddings
 ### CompletionTranformer 
 
 Coming soon, loosly based on `app/Transformers/HtmlToTextTransformer.php`
+
+
+## TODO
+  * `app/Models/Transformer.php:39` Get this into the queue system
