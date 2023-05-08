@@ -16,3 +16,8 @@ This will take the Embedding in the Message model and search, it will return the
 
 ### EmbedQuestion `app/ResponseType/Types/EmbedQuestion.php`
 This will take the Message model `content` and use that for make an embed out of it and save it back to `embedding`
+
+### CombineContent `app/ResponseType/Types/CombineContent.php`
+This will take the ResponseDto `content` and iterate over it to shorten it for token usage. This is good to use after search results of VectorSearch
+
+
