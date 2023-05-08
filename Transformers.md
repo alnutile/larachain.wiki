@@ -1,21 +1,6 @@
 These are classes that can step through in order a bunch of transformations to the Document model.
 
-## Classes
-In the existing example see 
 
-### PdfTransformer 
-
-`app/Transformers/Types/PdfTransformer.php` which will break the PDF in to DocumentChunks based on pages
-
-### Embed Transformer 
-
-`app/Transformers/Types/EmbedTransformer.php`
-
-This will turn the chunks into embeddings
-  
-### CompletionTranformer 
-
-Coming soon, loosly based on `app/Transformers/HtmlToTextTransformer.php`
 
 ## Model
 
@@ -38,3 +23,20 @@ This will be compatible with with [https://github.com/alnutile/larachain-prompt-
 
 This will be used in Tranformers that communicate with LLMs like OpenAI see the Type above called "CompletionTranformer"
 
+
+## Types
+In the existing example see 
+
+### PdfTransformer 
+
+`app/Transformers/Types/PdfTransformer.php` which will break the PDF in to DocumentChunks based on pages
+
+### Embed Transformer 
+
+`app/Transformers/Types/EmbedTransformer.php`
+
+This will turn the chunks into embeddings
+  
+### CompletionTranformer 
+
+Coming soon, loosly based on `app/Transformers/HtmlToTextTransformer.php`
