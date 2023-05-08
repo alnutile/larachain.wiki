@@ -59,11 +59,14 @@ You can see in `database/factories/SourceFactory.php:40`
 ```
 
 
+#### WebUpload [COMING SOON]
+WebUpload Source that will then make a UI in LaraChain for the user to use
+
 #### Web [COMING SOON]
-Simple example of getting a web page for later trasformation
+Simple example of getting a web page for later transformation
 
 #### S3Dir [COMING SOON]
-Simple example of getting a web page for later trasformation
+Get files from S3 Dir
 
 ## TODO
 
