@@ -31,6 +31,11 @@ You can put your own types in here as long as the extend the `BaseSourceType`
 
 This field will be used if there are multiple sources and they need to be batched
 
+### Type Field
+This is cast to `app/Source/SourceTypeEnum.php:5` see more below.
+
+### MetaData Field
+Encrypted array cast field to hold needing config data for the different source types
 
 ## Source Types
 You can see the types in `app/Source/SourceTypeEnum.php`
