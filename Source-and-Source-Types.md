@@ -27,6 +27,9 @@ Then it will get the file and download it.
 
 You can put your own types in here as long as the extend the `BaseSourceType`
 
+### Order Field
+
+This field will be used if there are multiple sources and they need to be batched
 
 
 ## Source Types
