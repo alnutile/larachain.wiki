@@ -13,6 +13,9 @@ In the existing example see
 
 This will turn the chunks into embeddings
   
+### CompletionTranformer 
+
+Coming soon, loosly based on `app/Transformers/HtmlToTextTransformer.php`
 
 ## Model
 
@@ -29,4 +32,9 @@ For example Project 1 might have 2 Transformers
   * PdfTransformer to get all the content out of the PDF into DocumentChunks
   * EmbedTransformer to the embed all the chunk data
 
+### Prompt Token Field
+
+This will be compatible with with [https://github.com/alnutile/larachain-prompt-templates](https://github.com/alnutile/larachain-prompt-templates)
+
+This will be used in Tranformers that communicate with LLMs like OpenAI see the Type above called "CompletionTranformer"
 
