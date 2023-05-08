@@ -14,7 +14,7 @@ This is ready to use, point it to a url with a web file and it will download it.
 
 You can see in `database/factories/SourceFactory.php:40`
 
-```json
+```php
 [
     'type' => SourceTypeEnum::WebFile,
     'meta_data' => [
