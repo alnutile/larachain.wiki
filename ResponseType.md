@@ -10,3 +10,9 @@ For example it could go from "User Request in UI -> Embed Question Response Type
 
 
 ## Types
+
+### VectorSearch `app/ResponseType/Types/VectorSearch.php`
+This will take the Embedding in the Message model and search, it will return the results in the ResponseDto
+
+### EmbedQuestion `app/ResponseType/Types/EmbedQuestion.php`
+This will take the Message model `content` and use that for make an embed out of it and save it back to `embedding`
