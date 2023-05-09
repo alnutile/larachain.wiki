@@ -20,4 +20,20 @@ This will take the Message model `content` and use that for make an embed out of
 ### CombineContent `app/ResponseType/Types/CombineContent.php`
 This will take the ResponseDto `content` and iterate over it to shorten it for token usage. This is good to use after search results of VectorSearch
 
+### ChatUI `app/ResponseType/Types/ChatUi.php`
+This will take the ResponseDto `content` and do a few things
+  * See if there is a System message
+    * If not it will make one with the prompt related to the ResponseType (see below PromptToken explained)
+
+
+
+## PromptToken explained
+We are using this library https://github.com/alnutile/larachain-prompt-templates
+
+I will show how it is attached to the `ResposeType` form shortly
+
+
+  
+
+
 
