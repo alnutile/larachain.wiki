@@ -15,7 +15,12 @@ Looking at their opening statement:
 >
 >  As such, the LangChain framework is designed with the objective in mind to enable those types of applications.
 
-I would like LaraChain to be a framework that grows into this as well. By creating a pluggable foundation for taking in data from different sources, passing them through various transformers, and then easily creating outbound resources, we can enable companies of any size to get the most out of their data and benefit from the LLM/AI breakthrough
+I would like LaraChain to be a framework that grows into this as well. By creating a pluggable foundation for taking in data from different sources, passing them through various transformers, and then easily creating outbound resources, we can enable companies of any size to get the most out of their data and benefit from the LLM/AI breakthrough.
+
+
+## Tasks
+
+[https://github.com/users/alnutile/projects/2](https://github.com/users/alnutile/projects/2)
 
 ## Setting up
 It is a pretty standard Laravel app + the need for [Sail](https://laravel.com/docs/10.x/sail) for Postgres only.
