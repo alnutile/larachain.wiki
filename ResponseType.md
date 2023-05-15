@@ -12,7 +12,7 @@ For example it could go from "User Request in UI -> Embed Question Response Type
 
 Simple way to get started is to run
 
-``bash
+```bash
 php artisan larachain:response_type:create
 ```
 
