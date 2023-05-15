@@ -8,6 +8,43 @@ The output might be the final output to a "ChatUI" or an "Api"
 
 For example it could go from "User Request in UI -> Embed Question Response Type -> Search Vectors Response Type -> Chat OpenAI RepsonseType (which streams the results)"
 
+## Generator
+
+Simple way to get started is to run
+
+``bash
+php artisan larachain:response_type:create
+```
+
+Then you will be asked a few things
+
+### Name
+Just the name of the ResponseType in my example it is a "StringReplacer"
+
+### Description
+Let the person know what is does
+
+### Does it require settings
+This will [COMING SOON] generate a update/edit route so you can then update the needed fields on the model.
+
+The two fields are `meta_data` and `prompt_token` in my example my `meta_data` might look like this
+
+```json
+
+{
+  "search": [
+    "foo",
+    "bar"
+  ],
+  "replace": [
+    "baz",
+    "boo"
+  ]
+}
+```
+
+You can then make sure the generated Controller does the updates and validation and the generated Vuejs files will handle the UI
+
 
 ## Types
 
