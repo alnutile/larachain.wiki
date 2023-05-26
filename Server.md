@@ -20,18 +20,6 @@ export PGPASSWORD=$DB_PASSWORD && sudo -u postgres psql -d $DB_NAME -c "CREATE E
 echo "PostgreSQL and Vector installation complete"
 ```
 
-**OR**
-
-```bash
-apt update
-apt install postgresql-15-pgvector
-```
-
-then 
-```bash
-sudo -u postgres psql -d YOUR_DB_NAME
-CREATE EXTENSION vector;
-```
 
 ## Oh oh
 If that does not work try:
