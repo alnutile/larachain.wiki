@@ -1,4 +1,26 @@
-For simplicity sake I use Forge to manage many database. When done setting up a Database server Postgres v15 I just run as root
+## Forge
+For simplicity sake I use Forge to manage many database. When done setting up a Database server Postgres v15.
+
+You can run this recipe:
+
+```
+#!/bin/bash
+
+# Define your database password and name here
+DB_PASSWORD=""
+DB_NAME=""
+
+# Update package list
+apt update
+apt install postgresql-15-pgvector
+
+
+export PGPASSWORD=$DB_PASSWORD && sudo -u postgres psql -d $DB_NAME -c "CREATE EXTENSION vector;"
+
+echo "PostgreSQL and Vector installation complete"
+```
+
+**OR**
 
 ```bash
 apt update
@@ -11,6 +33,7 @@ sudo -u postgres psql -d YOUR_DB_NAME
 CREATE EXTENSION vector;
 ```
 
+## Oh oh
 If that does not work try:
 
 The command `sudo apt-get install postgresql-server-dev-15` is for installing the PostgreSQL development package, which includes header files and libraries necessary to compile PostgreSQL and extensions. 
