@@ -1,5 +1,6 @@
 ## Intro to LaraChain
 
+<img width="1385" alt="image" src="https://github.com/alnutile/larachain/assets/365385/5941d493-a54c-4531-9b8c-3e697c367348">
 
 You can watch an introductory video [here](https://youtu.be/cz7d6d3pk4o).
 This project was inspired by https://docs.langchain.com/docs/. As a long-time PHP/Laravel developer, I was concerned about the place of PHP and Laravel in this new age of AI, LLM, and Python.
@@ -17,7 +18,6 @@ Looking at their opening statement:
 
 I would like LaraChain to be a framework that grows into this as well. By creating a pluggable foundation for taking in data from different sources, passing them through various transformers, and then easily creating outbound resources, we can enable companies of any size to get the most out of their data and benefit from the LLM/AI breakthrough.
 
-<img width="1385" alt="image" src="https://github.com/alnutile/larachain/assets/365385/5941d493-a54c-4531-9b8c-3e697c367348">
 
 ## Tasks
 
