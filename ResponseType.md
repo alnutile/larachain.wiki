@@ -67,7 +67,9 @@ This will take the ResponseDto `content` and do a few things
     * If not it will make one with the prompt related to the ResponseType (see below PromptToken explained)
   * Create assistant message before and after if needed
 
-
+### ChatAPI
+`app/ResponseType/Types/ChatApi.php`
+You can quickly create a Fortify based api endpoint for applications to talk to your data. You can see it in action [here](https://youtu.be/_ZHbHCLQceQ)
 
 ## PromptToken explained
 We are using this library https://github.com/alnutile/larachain-prompt-templates
