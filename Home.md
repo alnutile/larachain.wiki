@@ -86,6 +86,13 @@ This is how LaraChain can offer the data to the user or systems that would like 
 
 Let's see how this works. The video shows it being used, by the way. So once you create an Outbound, you attach "Response Types" to it. These are how we do something with the incoming request. Let's list them out in this example:
 
+#### API Outbound type 
+This lays the foundation for creating auth based api. You can learn more about it [here](https://www.youtube.com/watch?v=_ZHbHCLQceQ)
+As with the ChatUI Outbound, you can add any of the response types needed to filter and process the data.
+
+#### ChatUI Outbound
+This lays the foundation for creating a chat ui to have an interface to chat with an LLM you can see that in action [here](https://youtu.be/cz7d6d3pk4o)
+
 #### Embed Question
 We need to use the LLM to make embeddings from the question. This is saved to the Message Model (more on this shortly) and passed to the next Response Type.
 
