@@ -17,6 +17,7 @@ Looking at their opening statement:
 
 I would like LaraChain to be a framework that grows into this as well. By creating a pluggable foundation for taking in data from different sources, passing them through various transformers, and then easily creating outbound resources, we can enable companies of any size to get the most out of their data and benefit from the LLM/AI breakthrough.
 
+<img width="1346" alt="image" src="https://github.com/alnutile/larachain/assets/365385/fd4f7307-3592-4bef-a089-58bd461d922d">
 
 ## Tasks
 
