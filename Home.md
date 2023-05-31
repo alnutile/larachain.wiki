@@ -17,7 +17,7 @@ Looking at their opening statement:
 
 I would like LaraChain to be a framework that grows into this as well. By creating a pluggable foundation for taking in data from different sources, passing them through various transformers, and then easily creating outbound resources, we can enable companies of any size to get the most out of their data and benefit from the LLM/AI breakthrough.
 
-<img width="1346" alt="image" src="https://github.com/alnutile/larachain/assets/365385/fd4f7307-3592-4bef-a089-58bd461d922d">
+<img width="1385" alt="image" src="https://github.com/alnutile/larachain/assets/365385/5941d493-a54c-4531-9b8c-3e697c367348">
 
 ## Tasks
 
@@ -68,6 +68,9 @@ This is what we do when we break up the Source into smaller chunks. If we contin
 ### Transformer
 Now that we have a Source or Sources and have run them, what do we want to do with the data? This is where Transformers come in. Just like Sources, you can easily add them. Some might have settings, and some might simply let you add them, like the "Embedding Transformer."
 
+<img width="544" alt="image" src="https://github.com/alnutile/larachain/assets/365385/e520d439-5fef-4f34-9001-0de9a71d99cc">
+
+
 In this WebPDF example, here's how they work:
 
 #### PDF Parser
@@ -86,6 +89,8 @@ Thanks to Horizon, we can parse a lot of data in the background.
 This is how LaraChain can offer the data to the user or systems that would like to get the results. In this case, there is a "Playground" in the Project area itself. Right now, there is ONE pluggable working called ChatUI, which is what the Project page uses to integrate with, in this case, OpenAI Chat (but soon Google Chat etc.). However, the API Outbound will be available soon, and more options will be added.
 
 Let's see how this works. The video shows it being used, by the way. So once you create an Outbound, you attach "Response Types" to it. These are how we do something with the incoming request. Let's list them out in this example:
+
+<img width="1034" alt="image" src="https://github.com/alnutile/larachain/assets/365385/24d34112-1300-44e5-9b3e-c1158a5269cf">
 
 #### API Outbound type 
 This lays the foundation for creating auth based api. You can learn more about it [here](https://www.youtube.com/watch?v=_ZHbHCLQceQ)
